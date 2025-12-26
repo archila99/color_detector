@@ -1,0 +1,20 @@
+# .gitignore for Node/Express Backend
+
+# Dependencies
+/node_modules
+
+# macOS system files
+.DS_Store
+
+# Secrets and Local Configuration
+# This ignores all files that start with .env
+.env*
+.env
+
+# Logs
+*.log
+
+google-key.json
+
+# User uploads
+/uploads/

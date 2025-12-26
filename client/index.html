@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Color Analyzer</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    body { font-family: Arial, sans-serif; padding: 2rem; }
+    .hidden { display: none; }
+    #analysis-result { font-weight: bold; margin-top: 1rem; }
+    #raw-data { background: #f0f0f0; padding: 1rem; margin-top: 1rem; white-space: pre-wrap; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🎨 Color Analyzer</h1>
+    <p>Upload a photo and I’ll tell you if it’s black & white or colorful.</p>
+  </header>
+
+  <main>
+    <input type="file" id="image-upload" accept="image/*" />
+    <button id="analyze-button">Analyze Photo</button>
+
+    <div id="loading-message" class="hidden">Analyzing...</div>
+    <p id="analysis-result"></p>
+    <pre id="raw-data"></pre>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
