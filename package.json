@@ -2,9 +2,10 @@
   "name": "smart-photo-sorter",
   "version": "1.0.0",
   "description": "A web application that analyzes uploaded photos to determine if they are colorful or black and white.",
-  "main": "index.js",
+  "main": "backend/index.js",
   "scripts": {
-    "start": "node index.js"
+    "start": "node backend/index.js",
+    "dev": "node backend/index.js"
   },
   "keywords": [
     "photo",

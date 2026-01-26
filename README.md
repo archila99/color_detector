@@ -32,6 +32,10 @@ A web application that analyzes uploaded photos to determine if they are colorfu
    ```bash
    npm start
    ```
+   Or for development:
+   ```bash
+   npm run dev
+   ```
    The server will run on `http://localhost:3000`.
 
 ## Usage
@@ -42,11 +46,13 @@ A web application that analyzes uploaded photos to determine if they are colorfu
 
 ## Project Structure
 
-- `client/`: Frontend files (HTML, CSS, JS).
-- `server/`: Additional backend modules.
-- `uploads/`: Temporary storage for uploaded files (not committed).
-- `index.js`: Main server entry point.
-- `google-key.json`: (Ignored) Configuration for external services.
+- `backend/`: Backend server files
+  - `index.js`: Main server entry point
+  - `uploads/`: Temporary storage for uploaded files (not committed)
+- `frontend/`: Frontend files (HTML, CSS, JS)
+  - `index.html`: Main HTML file
+  - `app.js`: Frontend JavaScript
+  - `style.css`: Stylesheet
 
 ## License
 
