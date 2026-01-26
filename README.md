@@ -4,9 +4,12 @@ A web application that analyzes uploaded photos to determine if they are colorfu
 
 ## Features
 
-- **Photo Upload**: Users can upload images via a simple web interface.
-- **Color Analysis**: The backend analyzes the pixel data to calculate the percentage of colorful pixels.
-- **Instant Feedback**: The result (Colorful vs B&W) is displayed immediately to the user.
+- **Single Photo Analysis**: Upload a single image to determine if it's colorful or black & white
+- **Batch Folder Processing**: Upload a folder of images to automatically sort them
+- **Color Analysis**: Analyzes pixel data to calculate the percentage of colorful pixels
+- **Automatic Sorting**: Separates images into "colorful" and "b&w" folders
+- **ZIP Download**: Download sorted images as a ZIP file
+- **Instant Feedback**: Results displayed immediately with detailed file information
 
 ## Tech Stack
 
@@ -40,23 +43,49 @@ A web application that analyzes uploaded photos to determine if they are colorfu
 
 ## Usage
 
+### Single Photo Analysis
 1. Open `http://localhost:3000` in your browser.
-2. Click "Choose File" to select an image.
-3. Click "Analyze" to see the result.
+2. In the "Single Photo Analysis" section, click "Choose File" to select an image.
+3. Click "Analyze Photo" to see the result.
+
+### Folder Processing
+1. In the "Folder Processing" section, click the file input to select a folder.
+2. Select a folder containing JPG/PNG images.
+3. Click "Process Folder" to analyze and sort all images.
+4. Once processing is complete, click "Download Sorted Folder (ZIP)" to download the sorted images.
 
 ## Project Structure
 
-- `backend/`: Backend server files
-  - `index.js`: Main server entry point
-  - `routes/`: API route definitions
-  - `controllers/`: Request handlers
-  - `services/`: Business logic (image analysis, folder processing, zip creation)
-  - `utils/`: Utilities and constants
-  - `uploads/`: Temporary storage for uploaded files (not committed)
-- `frontend/`: Frontend files (HTML, CSS, JS)
-  - `index.html`: Main HTML file
-  - `app.js`: Frontend JavaScript
-  - `style.css`: Stylesheet
+```
+smart-photo-sorter/
+├── backend/
+│   ├── index.js              # Main server entry point
+│   ├── routes/               # API route definitions
+│   │   └── imageRoutes.js
+│   ├── controllers/          # Request handlers
+│   │   ├── imageController.js
+│   │   └── folderController.js
+│   ├── services/             # Business logic
+│   │   ├── imageAnalysisService.js
+│   │   ├── folderProcessingService.js
+│   │   └── zipService.js
+│   ├── utils/                # Utilities and constants
+│   │   ├── constants.js
+│   │   └── fileOperations.js
+│   └── uploads/              # Temporary storage (not committed)
+├── frontend/
+│   ├── index.html            # Main HTML file
+│   ├── js/                   # JavaScript modules
+│   │   ├── constants.js      # Frontend constants
+│   │   ├── utils.js          # Utility functions
+│   │   ├── api.js            # API communication
+│   │   ├── imageAnalyzer.js  # Single image analysis
+│   │   └── folderProcessor.js # Folder processing
+│   └── css/                  # Stylesheets
+│       ├── main.css          # Base styles
+│       └── components.css    # Component styles
+└── package.json
+```
 
 ## License
 
