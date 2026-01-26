@@ -8,6 +8,17 @@ header {
     margin-bottom: 30px;
     color: #333;
 }
+.section {
+    background: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 6px;
+    border: 1px solid #ddd;
+}
+.section h2 {
+    margin-top: 0;
+    color: #007bff;
+}
 .input-section {
     display: flex;
     gap: 10px;

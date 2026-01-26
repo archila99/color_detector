@@ -15,16 +15,28 @@
 <body>
   <header>
     <h1>🎨 Color Analyzer</h1>
-    <p>Upload a photo and I’ll tell you if it’s black & white or colorful.</p>
+    <p>Upload a photo or a folder of photos to analyze and sort them.</p>
   </header>
 
   <main>
-    <input type="file" id="image-upload" accept="image/*" />
-    <button id="analyze-button">Analyze Photo</button>
+    <div class="section">
+      <h2>Single Photo Analysis</h2>
+      <input type="file" id="image-upload" accept="image/*" />
+      <button id="analyze-button">Analyze Photo</button>
+      <div id="loading-message" class="hidden">Analyzing...</div>
+      <p id="analysis-result"></p>
+      <pre id="raw-data"></pre>
+    </div>
 
-    <div id="loading-message" class="hidden">Analyzing...</div>
-    <p id="analysis-result"></p>
-    <pre id="raw-data"></pre>
+    <div class="section">
+      <h2>Folder Processing</h2>
+      <p>Select a folder containing JPG images to automatically sort them into "b&w" and "colorful" folders.</p>
+      <input type="file" id="folder-upload" webkitdirectory directory multiple />
+      <button id="process-folder-button">Process Folder</button>
+      <div id="folder-loading" class="hidden">Processing folder...</div>
+      <div id="folder-progress" class="hidden"></div>
+      <div id="folder-result"></div>
+    </div>
   </main>
 
   <script src="app.js"></script>

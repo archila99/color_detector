@@ -19,3 +19,5 @@ google-key.json
 # User uploads
 /uploads/
 backend/uploads/
+backend/sorted-output/
+backend/temp-sorted-output/
