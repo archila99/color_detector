@@ -144,3 +144,41 @@ button:disabled {
 .file-list li:last-child {
   border-bottom: none;
 }
+
+/* Free Tier Notice */
+.free-tier-notice {
+  background: #fff3cd;
+  border: 1px solid #ffc107;
+  border-radius: 4px;
+  padding: 10px 15px;
+  margin: 15px auto;
+  max-width: 800px;
+  color: #856404;
+  font-size: 0.9em;
+}
+
+.free-tier-notice p {
+  margin: 0;
+}
+
+/* Wake-up Message */
+.wake-up-message {
+  background: #e7f3ff;
+  border: 1px solid #2196F3;
+  border-radius: 4px;
+  padding: 15px;
+  margin: 10px 0;
+  text-align: center;
+}
+
+.wake-up-message p {
+  margin: 5px 0;
+  color: #1976D2;
+  font-weight: 500;
+}
+
+.wake-up-note {
+  font-size: 0.9em;
+  font-style: italic;
+  color: #1565C0;
+}

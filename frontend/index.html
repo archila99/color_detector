@@ -11,6 +11,9 @@
   <header>
     <h1>🎨 Color Analyzer</h1>
     <p>Upload a photo or a folder of photos to analyze and sort them.</p>
+    <div id="free-tier-notice" class="free-tier-notice hidden">
+      <p>ℹ️ <strong>Note:</strong> This app runs on Render's free tier. The first request may take up to 50 seconds as the service wakes up from inactivity.</p>
+    </div>
   </header>
 
   <main>
@@ -38,8 +41,10 @@
   <!-- Load scripts in order -->
   <script src="js/constants.js"></script>
   <script src="js/utils.js"></script>
+  <script src="js/serviceWakeUp.js"></script>
   <script src="js/api.js"></script>
   <script src="js/imageAnalyzer.js"></script>
   <script src="js/folderProcessor.js"></script>
+  <script src="js/appInit.js"></script>
 </body>
 </html>
