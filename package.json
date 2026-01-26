@@ -5,7 +5,12 @@
   "main": "backend/index.js",
   "scripts": {
     "start": "node backend/index.js",
-    "dev": "node backend/index.js"
+    "dev": "node backend/index.js",
+    "build": "echo 'No build step required for this project'"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=9.0.0"
   },
   "keywords": [
     "photo",

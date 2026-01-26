@@ -21,3 +21,6 @@ google-key.json
 backend/uploads/
 backend/sorted-output/
 backend/temp-sorted-output/
+
+# Deployment files (keep render.yaml)
+# render.yaml is needed for deployment

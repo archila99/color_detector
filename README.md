@@ -87,6 +87,23 @@ smart-photo-sorter/
 └── package.json
 ```
 
+## Deployment
+
+This app is ready to deploy to Render. See [DEPLOYMENT.md](./DEPLOYMENT.md) for detailed deployment instructions.
+
+### Quick Deploy to Render
+
+1. Push your code to GitHub
+2. Go to https://dashboard.render.com
+3. Create a new Web Service
+4. Connect your GitHub repository
+5. Use these settings:
+   - **Build Command**: `npm install`
+   - **Start Command**: `npm start`
+   - **Environment**: Node
+
+The app will automatically detect the environment and use the correct API URLs.
+
 ## License
 
 ISC

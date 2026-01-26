@@ -1,8 +1,18 @@
 /**
  * Frontend Constants
  */
+// Detect API base URL - use current origin in production, localhost in development
+const getApiBaseUrl = () => {
+  // If we're on localhost, use localhost:3000 for development
+  if (window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1') {
+    return 'http://localhost:3000';
+  }
+  // Otherwise, use the current origin (works for Render and other deployments)
+  return window.location.origin;
+};
+
 const API_CONFIG = {
-  BASE_URL: 'http://localhost:3000',
+  BASE_URL: getApiBaseUrl(),
   ENDPOINTS: {
     ANALYZE_PHOTO: '/analyze-photo-upload',
     PROCESS_FOLDER: '/process-folder',
