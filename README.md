@@ -48,6 +48,10 @@ A web application that analyzes uploaded photos to determine if they are colorfu
 
 - `backend/`: Backend server files
   - `index.js`: Main server entry point
+  - `routes/`: API route definitions
+  - `controllers/`: Request handlers
+  - `services/`: Business logic (image analysis, folder processing, zip creation)
+  - `utils/`: Utilities and constants
   - `uploads/`: Temporary storage for uploaded files (not committed)
 - `frontend/`: Frontend files (HTML, CSS, JS)
   - `index.html`: Main HTML file
