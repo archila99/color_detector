@@ -26,20 +26,8 @@ async function processFolder() {
   });
 
   try {
-    // Show loading state with wake-up message
+    // Show loading state
     setLoadingState(elements, true, imageFiles.length);
-    showWakeUpMessage(elements.loadingElement);
-
-    // Ensure service is awake (for Render free tier)
-    const isAwake = await ensureServiceAwake((progress) => {
-      if (elements.progressElement) {
-        elements.progressElement.innerHTML = `<p>${progress.message}</p>`;
-      }
-    });
-
-    if (isAwake) {
-      elements.progressElement.innerHTML = `<p>Processing ${imageFiles.length} files...</p>`;
-    }
 
     // Call API
     const data = await processFolderAPI(formData);
@@ -51,29 +39,6 @@ async function processFolder() {
   } finally {
     setLoadingState(elements, false);
   }
-}
-
-/**
- * Shows wake-up message for free tier delay
- * @param {HTMLElement} element - Element to show message in
- */
-function showWakeUpMessage(element) {
-  if (!element) return;
-  
-  // Only show on production (not localhost)
-  if (window.location.hostname !== 'localhost' && window.location.hostname !== '127.0.0.1') {
-    if (element.tagName === 'DIV') {
-      element.innerHTML = `
-        <div class="wake-up-message">
-          <p>⏳ Service is waking up (this may take up to 50 seconds on free tier)...</p>
-          <p class="wake-up-note">Please wait while the server starts.</p>
-        </div>
-      `;
-    } else {
-      element.textContent = '⏳ Waking up service (may take up to 50 seconds)...';
-    }
-  }
-}
 }
 
 /**

@@ -16,16 +16,8 @@ const API_CONFIG = {
   ENDPOINTS: {
     ANALYZE_PHOTO: '/analyze-photo-upload',
     PROCESS_FOLDER: '/process-folder',
-    DOWNLOAD_ZIP: '/download-zip',
-    HEALTH: '/health'
+    DOWNLOAD_ZIP: '/download-zip'
   }
-};
-
-// Service wake-up configuration
-const WAKE_UP_CONFIG = {
-  TIMEOUT: 60000, // 60 seconds timeout for wake-up
-  RETRY_DELAY: 2000, // 2 seconds between retries
-  MAX_RETRIES: 30 // Maximum retry attempts
 };
 
 const SUPPORTED_IMAGE_TYPES = ['.jpg', '.jpeg', '.png', '.gif', '.bmp'];

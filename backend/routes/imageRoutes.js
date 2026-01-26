@@ -7,19 +7,6 @@ const { MAX_FILES } = require('../utils/constants');
 
 const router = express.Router();
 
-/**
- * Health check / Wake-up endpoint
- * GET /health
- * Used to wake up the service on Render free tier
- */
-router.get('/health', (req, res) => {
-  res.json({ 
-    status: 'ok', 
-    message: 'Service is awake',
-    timestamp: new Date().toISOString()
-  });
-});
-
 // Configure multer for file uploads
 const upload = multer({ dest: path.join(__dirname, '../uploads/') });
 
